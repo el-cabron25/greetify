@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Welcome Flow",
+    "trigger": "get_started",
+    "nodes": [
+      {
+        "id": "n1",
+        "type": "message",
+        "content": "Hi! Welcome to our bot 👋",
+        "next": "n2"
+      },
+      {
+        "id": "n2",
+        "type": "question",
+        "content": "What can I help you with?",
+        "options": ["Products", "Support", "Pricing"],
+        "next": {}
+      }
+    ]
+  }
+]
+
